@@ -21,12 +21,12 @@ A beginner Python project analysing the academic performance of 30 students acro
 
 ## Visualisations
 
-![Average mark by subject](images/subject_averages.png)
-![Students compared with the class average](images/students_vs_average.png)
-![Study hours vs average mark](images/study_hours.png)
-![Attendance vs average mark](images/attendance.png)
-![Average mark by attendance band](images/attendance_bands.png)
-![Correlation heatmap](images/correlation_heatmap.png)
+![Average mark by subject](subject_averages.png)
+![Students compared with the class average](students_vs_average.png)
+![Study hours vs average mark](study_hours.png)
+![Attendance vs average mark](attendance.png)
+![Average mark by attendance band](attendance_bands.png)
+![Correlation heatmap](correlation_heatmap.png)
 
 Subject marks correlate strongly with `Average_Mark` partly because the average is calculated from them.
 
