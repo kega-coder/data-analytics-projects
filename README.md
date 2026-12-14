@@ -1,2 +1,7 @@
-# data-analytics-projects
-Research portfolio showcasing data analysis workflows , statistical findings and project documentation
+# Data Analytics Projects
+
+A portfolio of beginner data analysis projects, with code, findings and documentation.
+
+## Projects
+
+- [Student Performance Analysis](student-performance-analysis/): marks, study hours and attendance for 30 students (simulated data)
