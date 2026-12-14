@@ -4,4 +4,4 @@ A portfolio of beginner data analysis projects, with code, findings and document
 
 ## Projects
 
-- [Student Performance Analysis](student-performance-analysis/): marks, study hours and attendance for 30 students (simulated data)
+- [Student Performance Analysis](Student-performance-analysis/): marks, study hours and attendance for 30 students (simulated data)
